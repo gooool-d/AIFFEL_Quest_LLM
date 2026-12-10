@@ -1,7 +1,8 @@
-** # AIFFEL LLM Engineering **
+# AIFFEL LLM Engineering 
 
 ## 아이펠 LLM 엔지니어 트랙 레포지토리 구조도
 
+```bash
 AIFFEL_Quest_LLM
 ├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
 │   └── DL01
@@ -26,3 +27,4 @@ AIFFEL_Quest_LLM
 │       └── README.md
 └── Python                 # 파이썬 모듈의 퀘스트
     └── README.md
+```
