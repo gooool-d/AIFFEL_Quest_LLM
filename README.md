@@ -1,4 +1,4 @@
-# ** AIFFEL LLM Engineering **
+** # AIFFEL LLM Engineering **
 
 ## 아이펠 LLM 엔지니어 트랙 레포지토리 구조도
 
